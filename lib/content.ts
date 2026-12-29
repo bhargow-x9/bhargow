@@ -94,7 +94,7 @@ export const PROJECTS: Project[] = [
     facts: [['24\u201336', 'plant slots'], ['15\u201320 L', 'tank']],
     summary: 'An automated aeroponics tower that feeds plant roots with a nutrient-rich mist instead of soil. It mists on a timer and recirculates the water, saving water and space. It is a prototype, being tested for water efficiency and plant response. Sensor-based automation and a mobile app are planned.',
     tech: ['Arduino Uno', 'Timed misting', 'Water recirculation'],
-    img: { src: '/img/aerotower.webp', w: 1600, h: 1004, alt: 'Title card for the AeroTower aeroponics system' },
+    img: { src: '/img/aerotower-build.webp', w: 1600, h: 1000, alt: 'The AeroTower prototype: four white towers of seedlings on a yellow pipe base' },
     live: { label: 'Visit the site', href: 'https://aeroponis.lovable.app/' },
     code: 'https://github.com/bhargow-x9/smart-aeroponics-system',
   },
@@ -104,7 +104,7 @@ export const PROJECTS: Project[] = [
     color: '#33c6ff',
     summary: 'A low-cost, semi-automated prototype where microalgae, air bubbles and LED light take in carbon dioxide and release oxygen. Made for sustainability awareness in schools, farms and urban spaces.',
     tech: ['Microalgae', 'LED lighting', 'Air bubbling'],
-    img: { src: '/img/hydrosynth.webp', w: 1600, h: 1004, alt: 'Title card for the Hydrosynth algae bioreactor' },
+    img: { src: '/img/hydrosynth-reactor.webp', w: 960, h: 600, alt: 'The Hydrosynth algae bioreactor, a lit tank of green microalgae' },
   },
   {
     name: 'Wireless Charging cum Parking',
@@ -112,7 +112,7 @@ export const PROJECTS: Project[] = [
     color: '#ffc61a',
     summary: 'A smart parking system with wireless mobile charging built in: vehicles parked in order, phones charged without cables. It was appreciated in the INSPIRE Awards.',
     tech: ['Sensors', 'Wireless power', 'Automation'],
-    img: { src: '/img/charge-park.webp', w: 1600, h: 1004, alt: 'Title card for the Wireless Charging cum Parking System' },
+    img: { src: '/img/charge-park-car.webp', w: 900, h: 563, alt: 'A car parked above a glowing wireless charging coil' },
     note: 'Prototype in progress.',
   },
   {
