@@ -1,0 +1,13 @@
+node_modules
+.next
+next-env.d.ts
+*.tsbuildinfo
+.vercel
+.env*
+.DS_Store
+
+# local tooling and working files, not part of the site
+.claude/
+*.blend
+*.blend1
+*.bak-*
