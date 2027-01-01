@@ -2,7 +2,7 @@
 
 import { useEffect } from 'react';
 
-const PARTS = '.about > *, .toolbox h2, .toolbox dl > div, .more h2, .more li, .testimonials > *, .contact > *';
+const PARTS = '.about > *, .toolbox h2, .toolbox dl > div, .more h2, .more li, .contact > *';
 
 /** Lifts each part of a section in as it scrolls into view. Added by script, so nothing stays hidden without it. */
 export default function Rise() {
