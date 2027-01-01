@@ -2,7 +2,7 @@ import type { ReactNode } from 'react';
 import AboutPhoto from '@/components/AboutPhoto';
 import BackToTop from '@/components/BackToTop';
 import ContactForm from '@/components/ContactForm';
-import Orbit from '@/components/Orbit';
+import Stack from '@/components/Stack';
 import Rise from '@/components/Rise';
 import Services from '@/components/Services';
 import SkillsKeyboard from '@/components/SkillsKeyboard';
@@ -10,7 +10,7 @@ import Stage from '@/components/Stage';
 import Testimonials from '@/components/Testimonials';
 import ThemeToggle from '@/components/ThemeToggle';
 import {
-  CERTIFICATIONS, EDUCATION, JOURNEY, SMALL_PROJECTS, GITHUB_BADGES, GITHUB_REPOS, NAV, PROFILE, SOCIALS, TESTIMONIALS, type Milestone,
+  CERTIFICATIONS, EDUCATION, JOURNEY, SMALL_PROJECTS, GITHUB_BADGES, GITHUB_REPOS, NAV, PROFILE, PROJECTS, SOCIALS, TESTIMONIALS, type Milestone,
 } from '@/lib/content';
 
 function Out({ href, className, children }: { href: string; className?: string; children: ReactNode }) {
@@ -40,7 +40,7 @@ export default function Home() {
         <Stage />
 
         <section className="work" id="work">
-          <Orbit />
+          <Stack />
         </section>
 
         <section className="about" id="about">
@@ -62,7 +62,7 @@ export default function Home() {
           <div className="about-panel">
             <div>
               <h3>Journey <span className="pill">2023 – now</span></h3>
-              <p>From green olympiads to an INSPIRE award, with five projects built or being built along the way.</p>
+              <p>From green olympiads to an INSPIRE award, with {PROJECTS.length} projects built or being built along the way.</p>
             </div>
             <div>
               <h3>What I focus on</h3>
@@ -86,7 +86,7 @@ export default function Home() {
             </div>
             <div>
               <h3>In numbers</h3>
-              <ul className="inline nums-row"><li><b>5</b> projects</li><li><b>8</b> awards and certificates</li></ul>
+              <ul className="inline nums-row"><li><b>{PROJECTS.length}</b> projects</li><li><b>8</b> awards and certificates</li></ul>
             </div>
           </div>
         </section>
