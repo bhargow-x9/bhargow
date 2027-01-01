@@ -7,9 +7,10 @@ import Rise from '@/components/Rise';
 import Services from '@/components/Services';
 import SkillsKeyboard from '@/components/SkillsKeyboard';
 import Stage from '@/components/Stage';
+import Testimonials from '@/components/Testimonials';
 import ThemeToggle from '@/components/ThemeToggle';
 import {
-  CERTIFICATIONS, EDUCATION, JOURNEY, SMALL_PROJECTS, GITHUB_BADGES, GITHUB_REPOS, NAV, PROFILE, PROJECTS, SOCIALS, type Milestone,
+  CERTIFICATIONS, EDUCATION, JOURNEY, SMALL_PROJECTS, GITHUB_BADGES, GITHUB_REPOS, NAV, PROFILE, PROJECTS, SOCIALS, TESTIMONIALS, type Milestone,
 } from '@/lib/content';
 
 function Out({ href, className, children }: { href: string; className?: string; children: ReactNode }) {
@@ -98,6 +99,10 @@ export default function Home() {
 
         <section className="services" id="services">
           <Services journey={milestones} small={SMALL_PROJECTS} />
+        </section>
+
+        <section className="testimonials" id="testimonials">
+          <Testimonials items={TESTIMONIALS} />
         </section>
 
         <section className="contact" id="contact">
