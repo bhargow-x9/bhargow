@@ -49,6 +49,7 @@ export default function Home() {
             <div className="hello">
               <p>Hi! I’m <em>{PROFILE.name}</em>, a <em>Class IX student</em> and school prefect at Chinmaya Vidyalaya, Bokaro Steel City. My journey began with simple experiments and has grown into projects that aim to solve real-world problems.</p>
               <p>I like building things with AI, robotics and sustainable tech, from an aeroponics tower and an algae bioreactor to a robot car and <em>BoardPrep</em>, which my team and I shipped to my school. I am an <em>INSPIRE awardee</em> and an NCSC state-level winner, and I enjoy graphic design, leading a team, managing projects and speaking in public. Outside of projects, I’m a <em>foodie</em> who loves travelling, and I like making the most of every opportunity.</p>
+              <p>I design <em>websites</em>, <em>graphics</em> and <em>magazines</em>, and I <em>host events</em>.</p>
               <p><em>Inspired by</em> Dr. A. P. J. Abdul Kalam: “Dream, Dream, Dream. Dreams transform into thoughts and thoughts result in action.”</p>
             </div>
             <h3>Contact</h3>
