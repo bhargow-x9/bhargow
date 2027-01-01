@@ -17,7 +17,7 @@ export const PROFILE = {
 
 export const SOCIALS: { label: string; href: string }[] = [
   { label: 'GitHub', href: 'https://github.com/bhargow-x9' },
-  { label: 'Instagram', href: 'https://instagram.com/Sparksofaura._01' },
+  { label: 'Instagram', href: 'https://instagram.com/reskull.io9' },
 ];
 
 /** e.g. { years: '2024 – 2026', title: 'Class 12, Science', place: 'Your school' } */
@@ -41,6 +41,10 @@ export const TESTIMONIALS: Testimonial[] = [
   { quote: 'Technology with agriculture - a perfect combination. The presenter communicated ideas very confidently and clearly.', name: 'Doctor', role: 'On the aeroponics project', date: '' },
 ];
 
+/* Copied from github.com/bhargow-x9; update by hand when badges or repos change. */
+export const GITHUB_BADGES = ['Galaxy Brain', 'Quickdraw', 'Pull Shark x2', 'Pair Extraordinaire', 'YOLO'];
+export const GITHUB_REPOS = ['bhargow', 'production-audit', 'smart-aeroponics-system', 'Powertree-1', 'Healthcare-bot', 'MAC-widget-wall-clone'];
+
 /* "Smaller things I made": these fly out of the container at the end of the drive. */
 export type SmallProject = { name: string; line: string; href: string };
 export const SMALL_PROJECTS: SmallProject[] = [
@@ -49,12 +53,12 @@ export const SMALL_PROJECTS: SmallProject[] = [
   { name: 'AeroTower site', line: 'Specs, steps and reviews', href: 'https://aeroponis.lovable.app/' },
   { name: 'AeroTower code', line: 'Research paper, parts list and slides', href: 'https://github.com/bhargow-x9/smart-aeroponics-system' },
   { name: 'GitHub', line: 'What I am building', href: 'https://github.com/bhargow-x9' },
-  { name: 'Instagram', line: 'The scrapbook of builds', href: 'https://instagram.com/Sparksofaura._01' },
+  { name: 'Instagram', line: 'The scrapbook of builds', href: 'https://instagram.com/reskull.io9' },
 ];
 
 /* The road in the Journey section, in order. 'mark' is painted on the road (keep it short);
    'when' is the full date shown on the card. Education and certifications above join the end of the road. */
-export type Milestone = { mark: string; when: string; title: string; text: string };
+export type Milestone = { mark: string; when: string; title: string; text: string; href?: string };
 export const JOURNEY: Milestone[] = [
   { mark: '2023', when: '2023', title: 'Green Olympiad', text: 'Certificate of Merit from TERI.' },
   { mark: '2024', when: '2024', title: 'Green Olympiad, again', text: 'A second Certificate of Merit from TERI.' },
@@ -63,6 +67,9 @@ export const JOURNEY: Milestone[] = [
   { mark: 'IBM', when: '2025', title: 'AI Fundamentals', text: 'IBM SkillsBuild: machine learning, neural networks, language processing and computer vision.' },
   { mark: 'NAIO', when: '2025', title: 'National AI Olympiad', text: 'Took part in the Foundation category, run by Accenture LearnVantage and TalentSprint.' },
   { mark: 'INSPIRE', when: '2025', title: 'INSPIRE Awardee', text: 'INSPIRE-MANAK (DST and NIF, Government of India), with a Rs 10,000 grant to build a prototype.' },
+  { mark: 'NCSC', when: '', title: 'NCSC state-level winner', text: 'Won at the state level and was shortlisted for the national level.' },
+  { mark: 'CBSE', when: '', title: 'CBSE Regional Expo', text: 'Took part successfully in the CBSE regional expo.' },
+  { mark: 'PREP', when: '', title: 'BoardPrep', text: 'Built and shipped with a team to Chinmaya Vidyalaya, Bokaro, running on an indigenous server.', href: 'https://boardprep.dpdns.org' },
   { mark: 'NOW', when: 'Now', title: 'Building and learning', text: `${PROFILE.availability}.` },
 ];
 

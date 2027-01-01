@@ -17,9 +17,10 @@ export default function JourneyContent({ items }: { items: Milestone[] }) {
       <ol className="jr-list">
         {items.map((m) => (
           <li key={m.mark + m.title}>
-            <time>{m.when}</time>
+            {m.when && <time>{m.when}</time>}
             <h3>{m.title}</h3>
             <p>{m.text}</p>
+            {m.href && <p><a href={m.href} target="_blank" rel="noopener noreferrer">{m.href.replace('https://', '')}</a></p>}
           </li>
         ))}
       </ol>
